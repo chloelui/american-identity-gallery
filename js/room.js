@@ -20,6 +20,7 @@ const LOOK_LEGS = "images/avatar-legs-4.png";
 [...WALK_FRAMES, IDLE_LEGS, BODY_SIDE, BODY_BACK, LOOK_LEGS].forEach(src => { new Image().src = src; });
 
 let looking = false;
+let lookFlip = 1;
 
 // ---------- SCROLLABLE HALLWAY ----------
 const START = 800, GAP = 650;
@@ -74,6 +75,10 @@ function openCard(a) {
     document.getElementById("card-body").textContent = a.body;
     overlay.hidden = false;
     keys.left = keys.right = false; // stop walking while reading
+
+    const artX = START + artifacts.indexOf(a) * GAP;
+    const avatarCenter = x + AVATAR_W() / 2;
+    lookFlip = artX > avatarCenter ? -1 : 1;
     looking = true;
 }
 function closeCard() { overlay.hidden = true; looking = false; }
@@ -125,7 +130,8 @@ function loop(now) {
     }
 
     avatar.style.left = x + "px";
-    avatar.style.transform = `scaleX(${facing})`;   // flips container w/ body + legs together
+    const flip = looking ? lookFlip : facing;
+    avatar.style.transform = `scaleX(${flip})`;   // flips container w/ body + legs together
 
     const vw = window.innerWidth;
     const cam = Math.min(Math.max(x - vw / 2, 0), world.offsetWidth - vw);
