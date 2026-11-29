@@ -2,15 +2,17 @@ const DATA = {
   room1: [
     { type: "floor",
       image: "images/room1/sparton.png",
+      artHeight: "16vh",
       pedestal: "images/pedestals/hourglass.png",
-      pedestalWidth: "18vh",                                // how wide pedestal is
+      pedestalWidth: "28vh",                                // how wide pedestal is
+      pedestalGap: "-5.5vh",
       plaque: "right",                                      // "below", "right", or "left" (optional, default "below")
       short: "Sparton \"Kingsway\" Television", title: "Sparton \"Kingsway\" Television", meta: "1960 · Canadian Post Card Company",
       body: "Purchases of commodities like refrigetors, cars, televisions, and homes shotu p with postwar consumer prosperity. To many, these objects represented the ideal American life. Especially after the grueling war, this new prosperity gave hope to many, giving the illusion that they could leave the dark events in the past.\nAlong with physical items, the American atomic family was idolized and portrayed in the media as the model family for people to follow. Notably, they were often represented as white families with traditional, patriarchal family structures. This made it seem as if anyone and everyone could eventually achieve this standard of life, but this was not the case for many Americans." },
 
     { type: "wall",
       image: "images/room1/standardofliving.png",
-      frame: "images/frames/gold-1.png",
+      frame: "images/frames/frame1.png",
       frameInset: "-10%",                                    // how far frame extends past art
       plaque: "below",
       short: "World’s Highest Standard of Living", title: "World’s Highest Standard of Living", meta: "1937 · Margaret Bourke-White",
@@ -26,7 +28,7 @@ const DATA = {
 
     { type: "wall",
       image: "images/room1/woman.png",
-      frame: "images/frames/gold-2.png",
+      frame: "images/frames/frame2.png",
       frameInset: "-10%",
       plaque: "below",
       short: "Woman at Work in Philadelphia Navy Yard", title: "Woman at Work in Philadelphia Navy Yard", meta: "1918",

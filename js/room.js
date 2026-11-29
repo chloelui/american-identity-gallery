@@ -22,7 +22,7 @@ const LOOK_LEGS = "images/avatar-legs-4.png";
 let looking = false;
 
 // ---------- SCROLLABLE HALLWAY ----------
-const START = 600, GAP = 550;
+const START = 800, GAP = 750;
 world.style.width = (START + artifacts.length * GAP + 400) + "px";  // total hallway length
 
 artifacts.forEach((a, i) => {
@@ -32,6 +32,8 @@ artifacts.forEach((a, i) => {
     const plaquePos = a.plaque || "below";
     el.className = `item ${a.type} plaque-${plaquePos}`;
     el.style.left = (START + i * GAP) + "px";
+
+    const artSize = `max-height:${a.artHeight || "32vh"}`;
     
     // artwork w/ custom frame if given
     let artHTML;
@@ -46,12 +48,14 @@ artifacts.forEach((a, i) => {
     }
 
     // pedestal image if given
-    const pedestalHTML = a.pedestal ? `<img class="pedestal" src="${a.pedestal}" alt="" style="width:${a.pedestalWidth || "16vh"}">` : "";
+    const pedestalHTML = a.pedestal 
+        ? `<img class="pedestal" src="${a.pedestal}" alt="" style="width:${a.pedestalWidth || "16vh"}; margin-top:${a.pedestalGap || "0px"}">` 
+        : "";
 
     // put art and pedestal together
     el.innerHTML = `
         <div class="piece">${artHTML}${pedestalHTML}</div>
-        <div class="plaque"><b>${a.short}</b>Click to read</div>`;
+        <div class="plaque"><b>${a.short}</b></div>`;
 
     el.querySelector(".plaque").addEventListener("click", () => openCard(a));
     world.appendChild(el);
