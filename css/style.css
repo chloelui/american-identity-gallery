@@ -119,16 +119,15 @@ body.room { height: 100vh; overflow: hidden; }
     padding: 1.4vh 1.2vw;
     background: var(--paper);
     color:#222;
-    border: 1.6px solid #222;
-    border-radius: 0;
-    box-shadow: none;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12),
+                0 0 2px rgba(0, 0, 0, 0.08);
     text-align: left;
     font-family: var(--sans);
     font-size: 1.5vh; line-height: 1.5;
     cursor: pointer;
-    transition: background .12s;
+    transition: box-shadow .15s;
 }
-.plaque:hover { background: #f5f2ec; }
+.plaque:hover { box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18), 0 0 2px rgba(0, 0, 0, 0.1); }
 .plaque b {
     display: block; margin-bottom: .8vh;
     font-family: var(--serif);
