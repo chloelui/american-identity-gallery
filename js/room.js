@@ -33,6 +33,7 @@ artifacts.forEach((a, i) => {
     const plaquePos = a.plaque || "below";
     el.className = `item ${a.type} plaque-${plaquePos}`;
     el.style.left = (START + i * GAP) + "px";
+    if (a.plaqueGap) el.style.gap = a.plaqueGap;
 
     const artSize = `max-height:${a.artHeight || "32vh"}`;
     
