@@ -7,7 +7,7 @@ const DATA = {
       pedestalWidth: "28vh",                                // how wide pedestal is
       pedestalGap: "-5.5vh",
       plaque: "right",                                      // "below", "right", or "left" (optional, default "below")
-      short: "Sparton \"Kingsway\" Television", title: "Sparton \"Kingsway\" Television", meta: "1960 · Canadian Post Card Company",
+      short: "Sparton \"Kingsway\" TV", title: "Sparton \"Kingsway\" TV", meta: "1960 · Canadian Post Card Company",
       body: "Purchases of commodities like refrigetors, cars, televisions, and homes shot up with postwar consumer prosperity. To many, these objects represented the ideal American life. Especially after the grueling war, this new prosperity gave hope to many, giving the illusion that they could leave the dark events in the past.\n\nAlong with physical items, the American atomic family was idolized and portrayed in the media as the model family for people to follow. Notably, they were often represented as white families with traditional, patriarchal family structures. This made it seem as if anyone and everyone could eventually achieve this standard of life, but this was not the case for many Americans." },
 
     { type: "wall",

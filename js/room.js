@@ -54,10 +54,14 @@ artifacts.forEach((a, i) => {
         ? `<img class="pedestal" src="${a.pedestal}" alt="" style="width:${a.pedestalWidth || "16vh"}; margin-top:${a.pedestalGap || "0px"}">` 
         : "";
 
+    const metaHTML = a.meta
+        ? a.meta.split("·").map(part => `<span>${part.trim()}</span>`).join("")
+        : "";
+
     // put art and pedestal together
     el.innerHTML = `
         <div class="piece">${artHTML}${pedestalHTML}</div>
-        <div class="plaque"><b>${a.short}</b></div>`;
+        <div class="plaque"><b>${a.short}</b>${metaHTML}</div>`;
 
     el.querySelector(".plaque").addEventListener("click", () => openCard(a));
     world.appendChild(el);
