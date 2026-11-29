@@ -22,8 +22,9 @@ const LOOK_LEGS = "images/avatar-legs-4.png";
 let looking = false;
 
 // ---------- SCROLLABLE HALLWAY ----------
-const START = 800, GAP = 750;
-world.style.width = (START + artifacts.length * GAP + 400) + "px";  // total hallway length
+const START = 800, GAP = 650;
+const END_PAD = 450;
+world.style.width = Math.max(START + (artifacts.length - 1) * GAP + END_PAD, window.innerWidth) + "px";  // total hallway length
 
 artifacts.forEach((a, i) => {
     const el = document.createElement("div");

@@ -52,7 +52,7 @@ body.home::after {                          /* the checkered floor drawn w/ pure
     content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22vh;
     background: repeating-conic-gradient(var(--terra) 0 25%, var(--tan) 0 50%) 0 0 / 11vh 11vh;
 }
-.home-avatar { position: absolute; left: 2vw; bottom: 2vh; height: 24vh; z-index: 5; }
+.home-avatar { position: absolute; left: 2vw; bottom: 2vh; height: 45vh; z-index: 5; }
 
 /* ---------- ROOM PAGE ---------- */
 body.room { height: 100vh; overflow: hidden; }
@@ -68,7 +68,7 @@ body.room { height: 100vh; overflow: hidden; }
 #door img { height: 100%; }
 #avatar {
     position: absolute; bottom: 4vh; z-index: 5;
-    height: 26vh;
+    height: 40vh;
     aspect-ratio: 7 / 10;
 }
 #avatar img {
@@ -86,9 +86,9 @@ body.room { height: 100vh; overflow: hidden; }
 .item.pedestal { bottom: 12vh; }
 
 /* plaque position w/ direction chosen by class from room.js */
-.item.plaque-below { flex-direction: column; margin-top: 10vh; }
-.item.plaque-right { flex-direction: row; }
-.item.plaque-left { flex-direction: row-reverse; }
+.item.plaque-below { flex-direction: column; gap: 4vh; }
+.item.plaque-right { flex-direction: row; gap: 3.5vh; }
+.item.plaque-left { flex-direction: row-reverse; gap: 3.5vh; }
 
 /* art + pedestal stack */
 .piece { display: flex; flex-direction: column; align-items: center; }
