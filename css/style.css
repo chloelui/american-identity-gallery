@@ -90,8 +90,8 @@ body.room { height: 100vh; overflow: hidden; }
 .item.pedestal { bottom: 12vh; }
 
 /* plaque position w/ direction chosen by class from room.js */
-.item.plaque-below { flex-direction: column; gap: 4vh; }
-.item.plaque-right { flex-direction: row; gap: 3.5vh; }
+.item.plaque-below { flex-direction: column; gap: 5vh; }
+.item.plaque-right { flex-direction: row; gap: 5vh; }
 .item.plaque-left { flex-direction: row-reverse; gap: 3.5vh; }
 
 /* art + pedestal stack */

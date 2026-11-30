@@ -36,18 +36,20 @@ artifacts.forEach((a, i) => {
     el.style.left = (START + i * GAP) + "px";
     if (a.plaqueGap) el.style.gap = a.plaqueGap;
 
-    const artSize = `max-height:${a.artHeight || "32vh"}`;
+    const artSize = a.artHeight
+        ? `height:${a.artHeight}; width:auto; max-height:none; max-width:none`
+        : "max-height:32vh";
     
     // artwork w/ custom frame if given
     let artHTML;
     if (a.frame) {
         artHTML = `
         <div class="frame-wrap" style="--inset:${a.frameInset || "-8%"}">
-            <img class="art" src="${a.image}" alt="${a.title}">
+            <img class="art" style="${artSize}" src="${a.image}" alt="${a.title}">
             <img class="frame" src="${a.frame}" alt="">
         </div>`;
     } else {
-        artHTML = `<img class="art plain" src="${a.image}" alt="${a.title}">`;
+        artHTML = `<img class="art plain"  style="${artSize}" src="${a.image}" alt="${a.title}">`;
     }
 
     // pedestal image if given

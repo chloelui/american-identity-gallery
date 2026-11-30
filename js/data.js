@@ -2,7 +2,7 @@ const DATA = {
   room1: [
     { type: "floor",
       image: "images/room1/sparton.png",
-      artHeight: "16vh",
+      artHeight: "25vh",
       pedestal: "images/pedestals/hourglass.png",
       pedestalWidth: "28vh",                                // how wide pedestal is
       pedestalGap: "-5.5vh",
@@ -36,6 +36,46 @@ const DATA = {
       plaqueGap: "7vh",
       short: "Woman at Work in Philadelphia Navy Yard", title: "Woman at Work in Philadelphia Navy Yard", meta: "1918",
       body: "The outbreak of World War I led many women to join the machining workforce. For once, women became a crucial part of the workforce and war effort.\n\nTheir contributions to the war demonstrates how the labor of those making possible the American dream is often concealed under the more visible images of idealized America. The reality is that the economic growth powering the American image relies on physical labor that isn't sufficiently addressed.\n\nFurthermore, women's experiences of the American dream differed greatly from those of men, and much like people of color, they were often excluded from the country's major advancements."
+    }
+  ],
+
+  room2: [
+    { type: "wall",
+      image: "images/room2/certificate.png",
+      frame: "images/frames/frame3.png",
+      frameInset: "-15%",
+      plaque: "right",
+      short: "Document of Certificate Verification", title: "Document of Certificate Verification", meta: "1960 · U.S. National Archives and Records Administration",
+      body: "The Chinese Exclusion Act, passed in 1882, banned Chinese laborers from immigrating to the United States for 10 years. It was the first time that an ethnic group had been federally prohibited from entering the Land of the Free. Not only did it require non-laborers to get certification to prove their citizenship qualification, but it also placed new requirements on Chinese residents who already lived in America if they wanted to re-enter after leaving.\n\nIn 1902, Congress extended the Chinese Exclusion Act for another 10 years through the Geary Act, which added restrictions by requiring Chinese residents to register and obtain certificates of residence, like the one depicted. Any residents who failed to provide certificates of residence could face deportation. These exclusion acts were only repealed in 1943, when China became a member of the Allied Nations in World War II, but the quotas still remained on Chinese immigrants.\n\nFrom the very beginning, federal laws limited who got to enjoy the American experience. Specific ethnic groups, like the Chinese, were targeted due to biased perceptions. Even after becoming legally accepted as American, many immigrants still face overt, but more often covert, forms of alienation. For Chinese-Americans specifically, the imposed concept of the \"model minority\" further complicates relationships with other races, making it ever the more difficult to integrate. This all comes to show how the process of immigration and assimilation does not end at the border."
+    },
+
+    { type: "wall",
+      image: "images/room2/maus.png",
+      frame: "images/frames/frame4.png",
+      frameInset: "-23%",
+      plaque: "below",
+      plaqueGap: "9vh",
+      short: "Maus I", title: "Maus I", meta: "1986 · Art Spiegelman",
+      body: "Art Spiegelman's landmark graphic novel revisits a World War II survivor's experiences in his homeland. The novel is importantly situated in the United States as a retelling of a story to later generations. Vladek, who is both Art's father and a central character of the semi-biographical novel, is an Polish immigrant, but his war trauma and survival habits evidently bleed into his everyday life in America, having consequential impacts on his daily life and interpersonal relationships.\n\nEven after crossing physical borders and being geographically and temporally separated from difficulties in their homelands, immigrants carry burdens with them to their new homes, forcing them to learn how to grapple with their new lives. Especially for individuals whose native language is not English, adaptation is a significant challenge, as language is a major part in determining who gets to be considered truly American.\n\nFrom various biological and psychological studies, it has also been shown that these difficulties can also spread intergenerationally, affecting children of immigrants. The immigrant experience is then not confined to immigrants themselves, but rather a constant fight that is carried across generations."
+    },
+
+    { type: "floor",
+      image: "images/room2/drums.png",
+      artHeight: "55vh",
+      plaque: "right",
+      short: "Conga Drums", title: "Conga Drums", meta: "1800s-1900s",
+      body: "Cultural dances are just one example of the many ways in which people stay rooted in their heritage while building a life in a new country. Cuban rumba, often accompanied by instruments like congo drums, claves, and cajones, reflects the blending of African musical and dance traditions in Cuba. After moving to the United States, many Cuban immigrants and descendants continue to practice these traditions to maintain their connections with their ancestry and rich cultural histories.\n\nFor many immigrants, dancing also creates a sense of community through shared rhythms and movements. In this way, there is no need for spoken word. Dance becomes a universal language that creates a space where immigrants can connect with others who share similar backgrounds. This allows cultural history and knowledge to be passed between generations, which is particularly important for maintaining a cultural presence in a new country."
+    },
+
+    { type: "floor",
+      image: "images/room2/chicken.png",
+      artHeight: "23vh",
+      pedestal: "images/pedestals/square.png",
+      pedestalWidth: "30vh",
+      pedestalGap: "-1.5vh",
+      plaque: "right",
+      short: "General Tso's Chicken", title: "General Tso's Chicken", meta: "1970s",
+      body: "When we think about Chinese food, we're often thinking about American-Chinese, or Sino-American, food that didn't quite exist in China. Many of the dishes so familiar to us today emerged from the cooking of Chinese immigrants who catered traditional recipes to cater towards local Western palates.\n\nAs the story goes, General Tso's Chicken as we know it today originated in the 1970s after chef Tsung Ting Wang tweaked the recipe to adapt the Taiwanese dish to American tastes in New York City, creating the crispy, sweet, and tangy version popular today.\n\nIn a broader sense, General Tso's Chicken represents how immigrants are constantly finding ways to maintain and share parts of their culture, to remain connected to their roots amidst the constant changes in their lives. While it is certainly empowering, it also requires us to reconsider how we treat popularized, Americanized versions of traditional dishes and practices. It is important to recognize that authenticity may have been sacrificed in the process of adapting these dishes for local tastes, thus reshaping their identities to fit Americanized preconceptions of those identities."
     }
   ]
 };
