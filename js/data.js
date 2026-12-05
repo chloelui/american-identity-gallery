@@ -133,9 +133,9 @@ const DATA = {
     { type: "wall",
       image: "images/room4/headline.png",
       frame: "images/frames/frame2.png",
-      frameInset: "-20%",
+      frameInset: "-17%",
       plaque: "right",
-      plaqueGap: "5vh",
+      plaqueGap: "7vh",
       short: "Headline of Washington Evening Star", title: "Headline of Washington Evening Star", meta: "1920 · Library of Congress",
       body: "The 19th Amendment was ratified on August 18, 1920. The pictured newspaper was printed just a week after, on August 26, highlighting just how central of a topic this was at the time. After centuries of fighting for women's and universal suffrage, with efforts that can be traced back to the Seneca Falls Convention in 1848, this amendment formally made it illegal to deny or abridge citizens' rights to vote on account of their sex. This was major progress towards achieving more equitable and universal political participation opportunities.\n\nAccess to the ballot had been historically restricted, yet suffrage had always been an embodiment of the American democratic experience. After all, what is representation and self-advocacy if not voicing one's political opinions and having a say in government outcomes? Just like the right to life and liberty, political participation is meant to be a fundamental right, not a privilege reserved for a limited few.\n\nThe 19th Amendment was a significant step, but it didn't immediately solve every problem. Even with the laws written and enacted, many colored women still faced barriers to voting, showing how American identity is ever-changing, continually shaped by struggles to make the ideals of equality and democracy more inclusive."
     },
@@ -143,16 +143,16 @@ const DATA = {
     { type: "wall",
       image: "images/room4/parade.png",
       frame: "images/frames/frame7.png",
-      frameInset: "-20%",
+      frameInset: "-25%",
       plaque: "bottom",
-      plaqueGap: "7vh",
+      plaqueGap: "11vh",
       short: "Christopher Street West Plaque", title: "Christopher Street West Plaque", meta: "2005",
       body: "This plaque commemorates the first Pride parade in Los Angeles. Between June 27-28, 1970, thousands of people gathered together and participate in the first Pride marches across the United States in celebration of the one-year anniversary of the Stonewall Uprising. It was originally called the Christopher Street Liberation Day March because Stonewall Inn was located on Christopher Street.\n\nStonewall Inn was one of the most popular gay bars in New York, making it a central target for police raids. Because homosexuality was considered a criminal offense at the time, many gay establishments operated without liquor licenses, making it easier to justify raids and police brutality. Police raids against LGBTQ+-friendly establishments were routine, but the one that occurred in the early hours of June 28, 1969 was different. Unlike earlier raids, patrons and neighborhood residents fought back and refused to disperse. These confrontations around Christopher Park lasted multiple nights, marking a pivotal moment for LGBTQ+ civil rights movement.\n\nThe uprising helped spark new activist organizations that led to the first Pride marches in 1970, which have become an annual tradition ever since. Even then, it took over 10 years before same-sex relationships became legalized in 1980.\n\nThe LGBTQ+ movement is part of a larger fight for identity representation. The fight itself is a part of American identity, as marginalized communities reshape American society by challenging ingrained discrimination and defining their positions in society. What is inspiring about these fights is that they are not limited to that one specific group, as their successes open up new opportunities and hopes for change for other subordinated groups as well. American identity is a constantly evolving concept, and the struggle for representation and equality takes on a central role in the construction of that identity."
     },
 
     { type: "floor",
       image: "images/room4/stools.png",
-      artHeight: "45vh",
+      artHeight: "60vh",
       plaque: "right",
       plaqueGap: "4vh",
       short: "Greensboro Counter Stools", title: "Greensboro Counter Stools", meta: "1960",
@@ -161,9 +161,11 @@ const DATA = {
 
     { type: "wall",
       image: "images/room4/button.png",
+      frame: "images/frames/frame8.png",
+      frameInset: "-15%",
       plaque: "right",
-      plaqueGap: "3vh",
-      short: "Justice for Vincent Chin Button Pin", title: "Justice for Vincent Chin Button Pin", meta: "1983 · American Citizens for Justice"
+      plaqueGap: "7vh",
+      short: "\"Justice for Vincent Chin\" Button Pin", title: "\"Justice for Vincent Chin\" Button Pin", meta: "1983 · American Citizens for Justice",
       body: "On the night of his bachelor party in 1982, Vincent Chin was tragically and brutally beat to death by two white autoworkers. It was a time of severe recession and layoffs in the auto industry, which many blamed on Japanese auto imports, and which was the primary cause of Chin's death. Chin was a Chinese-American draftsman and waiter, having little to no relationship with the auto industry, yet his perpetrators targeted him solely for his race.\n\nWhat sparked further outrage was the fact that his attackers faced no time in jail. This injustice roused a movement, uniting separated Asian American communities of Detroit, and later across the entire United States, for the first time to seek justice from the legal system. Activists in Detroit formed the American Citizens for Justice (ACJ) to demand federal civil rights charges, and they created the \"Justice for Vincent Chin\" pinback buttons to build visibility at rallies, press conferences, and community meetings.\n\nThe anti-Asian rhetoric had always permeated the folds of American society, but this was one of the first instances where attention was publicly and extensively called to anti-Asian discrimination. The unfortunate reality is that anti-Asian discrimination, specifically, is often concealed due to the perception that Asian Americans are the \"model minority\" group, that they can somehow be excluded from the discussions of racial violence because of their supposedly quiet hardwork and discipline (Oluo 191). This common preconception of the Asian community has made it difficult for Asians to seek justice or unite forces with other people of color.\n\nThe racism and violence has always existed, but it is only fairly recently that it has been noticed by the public. Attention to this problem does not necessarily imply recognition, and the fight for Asian American representation is still ongoing. The longer that stereotypes and prejudices have been allowed to define a group of people and their identities, the longer it will take to reverse the process and mindset that have ingrained those biased perspectives."
     }
   ]
