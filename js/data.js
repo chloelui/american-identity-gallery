@@ -22,6 +22,7 @@ const DATA = {
 
     { type: "floor",
       image: "images/room1/ernest.png",
+      artHeight: "40vh",
       pedestal: "images/pedestals/square.png",
       pedestalWidth: "24vh", 
       pedestalGap: "-2vh",

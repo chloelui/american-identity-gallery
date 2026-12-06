@@ -24,7 +24,7 @@ let lookFlip = 1;
 
 // ---------- SCROLLABLE HALLWAY ----------
 const START = 600, SPACING = 300;
-const END_PAD = 450;
+const END_PAD = 250;
 world.style.width = window.innerWidth + "px";
 const itemEls = [];
 
