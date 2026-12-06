@@ -120,7 +120,7 @@ const DATA = {
       image: "images/room3/maria.png",
       artHeight: "37vh",
       pedestal: "images/pedestals/vase.png",
-      pedestalWidth: "40vh",
+      pedestalWidth: "35vh",
       pedestalGap: "-6vh",
       plaque: "right",
       plaqueGap: "4vh",

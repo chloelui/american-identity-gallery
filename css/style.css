@@ -37,6 +37,13 @@ body.home { height: 100vh; overflow: hidden; position: relative; }
     display: flex; justify-content: center; gap: 3vw;
     align-items: flex-end;
 }
+body.room .title {
+    position: fixed; top: 0; left: 0; right: 0;
+    padding-left: calc(7vh + 190px);
+    padding-right: calc(7vh + 190px);
+    text-wrap: balance;
+    pointer-events: none;
+}
 .door { width: 19vw; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-decoration: none; transition: transform .15s; }
 .door:hover { transform: translateY(-6px); }
 .door img { width: 100%; display: block; }
