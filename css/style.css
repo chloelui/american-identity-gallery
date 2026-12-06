@@ -83,7 +83,7 @@ body.room { height: 100vh; overflow: hidden; }
 /* each artifact = a piece (art + pedestal/frame) plus a plaque */
 .item {
     position: absolute; display: flex; align-items: center;
-    gap: 1.5vh; transform: translateX(-50%);
+    gap: 1.5vh; width: max-content;
 }
 .item.wall { bottom: 38vh; }    /* hangs above floor line */
 .item.floor { bottom: 12vh; }   /* stands on floor */

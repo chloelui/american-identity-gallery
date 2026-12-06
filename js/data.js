@@ -15,8 +15,8 @@ const DATA = {
       image: "images/room1/standardofliving.png",
       frame: "images/frames/frame1.png",
       frameInset: "-20%",                                    // how far frame extends past art
-      plaque: "below",
-      plaqueGap: "7vh",
+      plaque: "right",
+      plaqueGap: "9vh",
       short: "World’s Highest Standard of Living", title: "World’s Highest Standard of Living", meta: "1937 · Margaret Bourke-White",
       body: "This photo was taken by photographer Margaret Bourke-White in Louisville after the flooding of the Ohio River, which killed almost 400 people and left millions homeless. It became recognizable to many Americans during the Great Depression for its juxtapositions of an idealized America in the backdrop against the harsh reality, especially for people of color.\n\nThe black and white coloring emphasizes the dreary reality of poverty, contrasted against the bright, looming depiction of prosperity in the background, almost taunting the viewer. Looking at this image, one begins to wonder who the American Dream was actually made for." },
 
@@ -34,8 +34,8 @@ const DATA = {
       image: "images/room1/woman.png",
       frame: "images/frames/frame2.png",
       frameInset: "-18%",
-      plaque: "below",
-      plaqueGap: "7vh",
+      plaque: "right",
+      plaqueGap: "8vh",
       short: "Woman at Work in Philadelphia Navy Yard", title: "Woman at Work in Philadelphia Navy Yard", meta: "1918",
       body: "The outbreak of World War I led many women to join the machining workforce. For once, women became a crucial part of the workforce and war effort.\n\nTheir contributions to the war demonstrates how the labor of those making possible the American dream is often concealed under the more visible images of idealized America. The reality is that the economic growth powering the American image relies on physical labor that isn't sufficiently addressed.\n\nFurthermore, women's experiences of the American dream differed greatly from those of men, and much like people of color, they were often excluded from the country's major advancements."
     }
@@ -56,8 +56,8 @@ const DATA = {
       image: "images/room2/maus.png",
       frame: "images/frames/frame4.png",
       frameInset: "-23%",
-      plaque: "below",
-      plaqueGap: "9vh",
+      plaque: "right",
+      plaqueGap: "5vh",
       short: "Maus I", title: "Maus I", meta: "1986 · Art Spiegelman",
       body: "Art Spiegelman's landmark graphic novel revisits a World War II survivor's experiences in his homeland. The novel is importantly situated in the United States as a retelling of a story to later generations. Vladek, who is both Art's father and a central character of the semi-biographical novel, is an Polish immigrant, but his war trauma and survival habits evidently bleed into his everyday life in America, having consequential impacts on his daily life and interpersonal relationships.\n\nEven after crossing physical borders and being geographically and temporally separated from difficulties in their homelands, immigrants carry burdens with them to their new homes, forcing them to learn how to grapple with their new lives. Especially for individuals whose native language is not English, adaptation is a significant challenge, as language is a major part in determining who gets to be considered truly American.\n\nFrom various biological and psychological studies, it has also been shown that these difficulties can also spread intergenerationally, affecting children of immigrants (Yehuda 43). The immigrant experience is then not confined to immigrants themselves, but rather a constant fight that is carried across generations."
     },
@@ -144,7 +144,7 @@ const DATA = {
       image: "images/room4/parade.png",
       frame: "images/frames/frame7.png",
       frameInset: "-25%",
-      plaque: "bottom",
+      plaque: "right",
       plaqueGap: "11vh",
       short: "Christopher Street West Plaque", title: "Christopher Street West Plaque", meta: "2005",
       body: "This plaque commemorates the first Pride parade in Los Angeles. Between June 27-28, 1970, thousands of people gathered together and participate in the first Pride marches across the United States in celebration of the one-year anniversary of the Stonewall Uprising. It was originally called the Christopher Street Liberation Day March because Stonewall Inn was located on Christopher Street.\n\nStonewall Inn was one of the most popular gay bars in New York, making it a central target for police raids. Because homosexuality was considered a criminal offense at the time, many gay establishments operated without liquor licenses, making it easier to justify raids and police brutality. Police raids against LGBTQ+-friendly establishments were routine, but the one that occurred in the early hours of June 28, 1969 was different. Unlike earlier raids, patrons and neighborhood residents fought back and refused to disperse. These confrontations around Christopher Park lasted multiple nights, marking a pivotal moment for LGBTQ+ civil rights movement.\n\nThe uprising helped spark new activist organizations that led to the first Pride marches in 1970, which have become an annual tradition ever since. Even then, it took over 10 years before same-sex relationships became legalized in 1980.\n\nThe LGBTQ+ movement is part of a larger fight for identity representation. The fight itself is a part of American identity, as marginalized communities reshape American society by challenging ingrained discrimination and defining their positions in society. What is inspiring about these fights is that they are not limited to that one specific group, as their successes open up new opportunities and hopes for change for other subordinated groups as well. American identity is a constantly evolving concept, and the struggle for representation and equality takes on a central role in the construction of that identity."

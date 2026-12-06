@@ -23,9 +23,10 @@ let looking = false;
 let lookFlip = 1;
 
 // ---------- SCROLLABLE HALLWAY ----------
-const START = 800, GAP = 650;
+const START = 600, SPACING = 300;
 const END_PAD = 450;
-world.style.width = Math.max(START + (artifacts.length - 1) * GAP + END_PAD, window.innerWidth) + "px";  // total hallway length
+world.style.width = window.innerWidth + "px";
+const itemEls = [];
 
 artifacts.forEach((a, i) => {
     const el = document.createElement("div");
@@ -33,7 +34,8 @@ artifacts.forEach((a, i) => {
     // read plaque setting or use "below" if didn't write one
     const plaquePos = a.plaque || "below";
     el.className = `item ${a.type} plaque-${plaquePos}`;
-    el.style.left = (START + i * GAP) + "px";
+    el.style.visibility = "hidden";
+    itemEls.push(el);
     if (a.plaqueGap) el.style.gap = a.plaqueGap;
 
     const artSize = a.artHeight
@@ -70,6 +72,38 @@ artifacts.forEach((a, i) => {
     world.appendChild(el);
 });
 
+// ---------- EVEN SPACING ----------
+// Measures each artifact's full visible width and places one after other w/ even spacing
+function layoutItems() {
+    let cursor = START;
+    itemEls.forEach(el => {
+        el.style.left = "0px";
+        const base = el.getBoundingClientRect().left;
+
+        // find leftmost + rightmost edges of everything visible in this artifact
+        let minL = Infinity, maxR = -Infinity;
+        el.querySelectorAll(".art, .frame, .pedestal, .plaque").forEach(n => {
+            const r = n.getBoundingClientRect();
+            minL = Math.min(minL, r.left);
+            maxR = Math.max(maxR, r.right);
+        });
+
+        const overhang = base - minL;
+        el.style.left = (cursor + overhang) + "px";
+        cursor += (maxR - minL) + SPACING;
+        el.style.visibility = "visible";
+    });
+    // hallway ends END_PAD px after last artifact
+    world.style.width = Math.max(cursor - SPACING + END_PAD, window.innerWidth) + "px";
+}
+
+Promise.all([
+    document.fonts.ready,
+    ...[...world.querySelectorAll(".item img")].map(img => img.decode().catch(() => {}))
+]).then(layoutItems);
+
+window.addEventListener("resize", layoutItems);
+
 // ---------- POP-UP CARD ----------
 function openCard(a) {
     document.getElementById("card-title").textContent = a.title;
@@ -78,7 +112,9 @@ function openCard(a) {
     overlay.hidden = false;
     keys.left = keys.right = false; // stop walking while reading
 
-    const artX = START + artifacts.indexOf(a) * GAP;
+    const pieceRect = itemEls[artifacts.indexOf(a)].querySelector(".piece").getBoundingClientRect();
+    const worldLeft = world.getBoundingClientRect().left;
+    const artX = pieceRect.left - worldLeft + pieceRect.width / 2;
     const avatarCenter = x + AVATAR_W() / 2;
     lookFlip = artX > avatarCenter ? -1 : 1;
     looking = true;
