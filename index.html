@@ -37,5 +37,25 @@
             <img src="images/avatar-body-side.png" alt="Visitor avatar">
             <img src="images/avatar-legs-1.png" alt="">
         </div>
+
+        <button class="sign" id="sign" aria-label="How to explore the gallery">
+            <img src="images/sign.png" alt="Sign: how to explore the gallery">
+        </button>
+
+        <!-- instructions popup (hidden until sign is clicked) -->
+        <div id="overlay" hidden>
+            <div class="card">
+                <button id="close" aria-label="Close">×</button>
+                <h2>How to explore</h2>
+                <ul class="how-to">
+                    <li><b>Choose a room.</b> Click any of the four doors to step into that exhibit.</li>
+                    <li><b>Walk the hallway.</b> Once you're in an exhibit, use the <b>← →</b> arrow keys (or <b>A</b> and <b>D</b>) to move the little monkey avatar left and right.</li>
+                    <li><b>Read about the art.</b> Interested in one of the pieces? Click a plaque next to a piece to open its details! Click the × or anywhere outside the card, or press Esc, to close it.</li>
+                    <li><b>Go back.</b> If you're getting tired of the exhibit, click the <b>Home</b> button at the top left, or walk back to the door at the start of the hallway and click it.</li>
+                </ul>
+            </div>
+        </div>
+
+        <script src="js/home.js"></script>
     </body>
 </html>
