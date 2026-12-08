@@ -136,7 +136,8 @@ document.addEventListener("keydown", e => setKey(e, true));
 document.addEventListener("keyup", e => setKey(e, false));
 
 // ---------- AVATAR ANIMATION ----------
-let x = 260;
+const MIN_X = () => window.innerWidth * 0.02;
+let x = MIN_X();
 let facing = 1;
 let last = performance.now(), walkTimer = 0, frame = 0;
 const SPEED = 320;
@@ -154,7 +155,7 @@ function loop(now) {
     } else if (dir !== 0) {
         body.src = BODY_SIDE;
         facing = dir;
-        x = Math.min(Math.max(x + dir * SPEED * dt, 120), MAX_X());
+        x = Math.min(Math.max(x + dir * SPEED * dt, MIN_X()), MAX_X());
         walkTimer += dt;
         if (walkTimer > FRAME_TIME) {
             walkTimer = 0;
